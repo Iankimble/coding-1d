@@ -54,3 +54,76 @@ Pick **one** topic from the list below:
 | **Actionable Safeguards** | Offers specific, realistic habits plus a sharp, memorable rule of thumb. | Offers reasonable safety tips and a basic rule of thumb. | Tips are generic, unrealistic, or missing a clear rule of thumb. | 
 | **Evidence & AI Log** | Cites 3+ credible sources accurately and includes a thorough AI transparency log. | Cites 2–3 sources and includes a basic AI log or clear no-AI note. | Missing credible sources, broken/unverified links, or omits AI log. | 
 | **Structure & Mechanics** | Follows all 5 sections, stays within 450–650 words, and uses clear, edited prose. | Mostly follows structure and word count with minor grammar or formatting slips. | Far outside word count, missing sections, or hard to follow. | 
+
+
+# Tech Concept Report: Sources & AI Prompt Log
+
+- **Student Name:**
+- **Report Topic / Tech Concept:**
+- **Date Submitted:**
+
+---
+
+## Part 1: Sources Used
+
+List all real sources used for your research in alphabetical order by the author's last name (or by the title if there is no author). Do not list AI tools as sources in this section.
+
+MLA Quick-Reference Format (9th Edition)
+
+Standard Web Article / Documentation:
+Last Name, First Name. "Title of Web Page or Article." Title of Website, Publisher or Organization (if different from website title), Day Month Year, URL.
+
+Example (With Author):
+Roose, Kevin. "How Large Language Models Actually Work." The New York Times, 15 Oct. 2024, www.nytimes.com/example-link.
+
+Example (Organization / No Individual Author):
+"What Is Quantum Computing?" IBM, 12 Jan. 2025, www.ibm.com/topics/quantum-computing.
+
+Your Works Cited List
+
+(Replace the placeholders below with your alphabetized MLA citations and a one-sentence note on how you used each source.)
+
+[MLA Citation 1]
+
+How I used this source:
+
+[MLA Citation 2]
+
+How I used this source:
+
+[MLA Citation 3]
+
+
+---
+
+## Part 2: AI Prompt Log
+
+If you used AI at any point, log each session below. If you did not use AI, write **"No AI used"** in the first row and skip to Part 3.
+
+### Prompt Entry 1
+- **Date:**
+- **AI Tool & Model:** *(e.g., Gemini, ChatGPT, Claude)*
+- **Task / Purpose:** *(e.g., explain concept, brainstorm structure, check clarity)*
+- **Exact Prompt:**
+  > Paste your prompt here.
+- **What I Kept vs. Changed:**
+- **How I Verified Accuracy:** *(Which real source or test confirmed this?)*
+
+### Prompt Entry 2
+- **Date:**
+- **AI Tool & Model:**
+- **Task / Purpose:**
+- **Exact Prompt:**
+  > Paste your prompt here.
+- **What I Kept vs. Changed:**
+- **How I Verified Accuracy:**
+
+---
+
+## Part 3: AI Use Summary & Verification Check
+
+- **AI Use Statement:** *(In 2–3 sentences, summarize how AI helped—or state that no AI was used—and confirm that you wrote and verified the final report yourself.)*
+- **Pre-Submission Check:**
+  - [ ] Every technical claim and statistic links to a real source in Part 1.
+  - [ ] Every AI prompt I used appears in Part 2.
+  - [ ] No private or sensitive personal information was pasted into AI prompts.
